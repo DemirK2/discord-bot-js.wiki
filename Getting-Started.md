@@ -2,6 +2,40 @@
 
 This guide will walk you through the steps to create your own Discord bot using this template. By following the steps below, you'll have your own repository set up and ready to code.
 
+---
+
+## Preparations
+
+Before you start coding your bot, you'll need to create a Discord bot application and install Node.js on your machine. Follow the steps below:
+
+### 1. Create a Discord Bot Application
+
+1. Go to the [Discord Developer Portal](https://discord.com/developers).
+2. Click **"New Application"**.
+3. Enter a name for your bot and click **"Create"**.
+4. In the left sidebar, go to **"Bot"** and click **"Add Bot"**.
+5. Confirm by clicking **"Yes, do it!"** to create your bot.
+6. Under **"Token"**, click **"Copy"** to save your bot token. (You’ll need this later when configuring the bot).
+
+**Note**: Keep your bot token safe and private, as anyone with access to it can control your bot.
+
+---
+
+### 2. Install Node.js
+
+1. Go to the official [Node.js website](https://nodejs.org) and download the latest version (LTS is recommended).
+2. Begin the installation process by running the installer.
+3. During installation, make sure to **tick the box** that says:
+   - **"Automatically install the necessary tools"**.
+   - **Note**: This will also install Chocolatey, a package manager for Windows. A new window will pop up after installation to complete the setup.
+4. Follow the prompts and allow the tools to be installed.
+
+---
+
+Once Node.js is installed and your Discord bot application is set up, you can move on to cloning the template repository and configuring your bot. 
+
+---
+
 ## Step 1: Create a New Repository from the Template
 
 1. **Use this template**:
