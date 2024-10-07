@@ -6,7 +6,7 @@ Welcome to the documentation for the **Discord Bot Template**. This wiki will gu
 
 ## Getting Started
 
-If you're new to this template, follow our [Getting Started Guide]() for step-by-step instructions on how to:
+If you're new to this template, follow our [Getting Started Guide](https://github.com/DemirK2/discord-bot-js/wiki/Getting-Started) for step-by-step instructions on how to:
 
 - Create your own repository from the template.
 - Set up your bot on your local machine.
